@@ -27,7 +27,6 @@ int main()
         //menulis dan memasukkan nilai dari variabel baris ke dalam file
         outfile << baris << endl;
     }
-
     //menutup file setelah penulisan selesai
     outfile.close();
 
@@ -39,3 +38,8 @@ int main()
     cout << endl << ">=Membuka dan membaca file " << endl;
     //kondisi jika file ada
     if (infile.is_open())
+    {
+        //perulangan untuk memunculkan setip baris
+        while (getline(infile, baris)) {
+            cout << baris << endl;
+        }
